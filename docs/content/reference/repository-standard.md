@@ -62,17 +62,9 @@ Custom properties are defined once for the whole organization and set per reposi
 
 Automation and repository search select module repositories with the `props.Type:Module` qualifier, for example `gh search repos --owner PSModule 'props.Type:Module'`.
 
-## Default branch and worktrees
+## Default branch
 
 Use `main` for active module repositories. Legacy repositories that still use `master` should not be used as examples for new work.
-
-Local work should use the organization worktree convention:
-
-- The bare repository stays at the repository root.
-- `main/` tracks the default branch.
-- Feature worktrees use `<type>-<slug>` directories and `<type>/<slug>` branches.
-
-For branch and worktree details, see [Git Worktrees](https://msx.no/docs/Ways-of-Working/Git-Worktrees/).
 
 ## Default repository layout
 
